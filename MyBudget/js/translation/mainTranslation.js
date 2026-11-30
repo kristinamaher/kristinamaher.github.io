@@ -156,11 +156,9 @@ const translation = {
           "common.amount": "Amount:",
  //Expenses
           "expenses.title": "Expenses",
-          "expenses.addExpense": "Add Espense",
+          "expenses.addExpense": "Add Expense",
           "expenses.expenseName": "Expense Name:",
-          "expenses.saveExpense": "Save Espense",
-          "expenses.billName": "Bill Name:",
-          "expenses.saveExpense": "Save Espense",
+          "expenses.saveExpense": "Save Expense",
           "expenses.dueDate": "Due Date:",
           "expenses.addBill": "Add Bill",
           "expenses.history": "Expense History",
@@ -169,7 +167,7 @@ const translation = {
  //expense and summary (in common)
            "outgoing.upcomingBills": "Upcoming Bills",
            "outgoing.totalExpense": "Total Expenses", 
-           "outgoing.noUpcomingBills": "no upcoming Bills",   
+           "outgoing.noUpcomingBills": "No Upcoming Bills",   
   //payment
           "payment.paymentMethod": "Payment Method:",
            "payment.cash": "Cash",
@@ -189,7 +187,7 @@ const translation = {
            "category.personal": "Personal",
            "category.travel": "Travel",
            "category.shopping": "Shopping",
-           "category.emergencyFund": "Energency Fund",
+           "category.emergencyFund": "Emergency Fund",
            "category.vehicle": "Vehicle",
            "category.retirement": "Retirement",
  //goal type
@@ -226,7 +224,7 @@ const translation = {
             "data.incomeGreater" : "Your income is currently greater than your expenses by ",
             "data.expenseGreater" :  "Your expenses currently exceed your income by ",
             "data.balanceEqual" :  "Your income and expenses are currently equal.",
-            "data." :  "Your income and expenses are currently equal.",
+           
      
     },
 //Japanese
