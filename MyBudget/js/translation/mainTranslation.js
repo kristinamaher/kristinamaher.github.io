@@ -462,10 +462,14 @@ ja: {
 "priority.title": "優先度：",
 "priority.high": "高",
 "priority.medium": "中",
-"priority.low": "低"
+"priority.low": "低",
 
- //data
- "data.summaryExpense": "支出データがありません。",
+//no data
+"data.summaryExpense": "支出データがありません。",
+"data.summaryTotal": "財務状況を確認するには、収入と支出を追加してください。",
+"data.incomeGreater": "現在、収入が支出を上回っています。差額は ",
+"data.expenseGreater": "現在、支出が収入を上回っています。差額は ",
+"data.balanceEqual": "現在、収入と支出は同額です。"
 }
 
 };
