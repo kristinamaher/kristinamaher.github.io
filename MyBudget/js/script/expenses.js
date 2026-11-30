@@ -180,7 +180,7 @@ function renderExpenses() {
 
     if (!account || account.expenses.length === 0) {
         const message = document.createElement("p");
-        message.textContent = "No expenses have been added.";
+        message.textContent = "expenses.noHistory";
         history.appendChild(message);
         updateExpenseTotals();
         return;
@@ -369,7 +369,7 @@ function renderBills() {
 
     if (!account || account.upcomingBills.length === 0) {
         const message = document.createElement("p");
-        message.textContent = "No upcoming bills.";
+        message.textContent = "outgoing.noUpcomingBills";
         container.appendChild(message);
         return;
     }
