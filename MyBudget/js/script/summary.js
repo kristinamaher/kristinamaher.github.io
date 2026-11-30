@@ -286,20 +286,21 @@ function displayExpenseCategories(
     }
 
     const categoryNames = {
-        housing: "Housing",
-        food: "Food",
-        transportation: "Transportation",
-        utilities: "Utilities",
-        healthcare: "Healthcare",
-        entertainment: "Entertainment",
-        subscription: "Subscription",
-        education: "Education",
-        personal: "Personal",
-        travel: "Travel",
-        shopping: "Shopping",
-        insurance: "Insurance",
-        other: "Other"
-    };
+    housing: getTranslation("category.housing"),
+    food: getTranslation("category.food"),
+    transportation: getTranslation("category.transportation"),
+    utilities: getTranslation("category.utilities"),
+    healthcare: getTranslation("category.healthcare"),
+    entertainment: getTranslation("category.entertainment"),
+    subscription: getTranslation("category.subscription"),
+    education: getTranslation("category.education"),
+    personal: getTranslation("category.personal"),
+    travel: getTranslation("category.travel"),
+    shopping: getTranslation("category.shopping"),
+    insurance: getTranslation("type.insurance"),
+    other: getTranslation("common.other")
+};
+
 
     const categoryTotals = {};
 
@@ -374,8 +375,9 @@ function displayExpenseCategories(
                 "p"
             );
 
-        emptyMessage.textContent =
-            "No expense data available.";
+        emptyMessage.textContent = getTranslation(
+        "data.summaryExpense"
+    );
 
         categoryContainer.appendChild(
             emptyMessage
@@ -409,12 +411,12 @@ function displayFinancialOverview(
         incomeTotal === 0 &&
         expenseTotal === 0
     ) {
-        overviewDisplay.textContent =
-            "Add income and expenses to see your financial overview.";
+        overviewDisplay.textContent = getTranslation(
+        "summary.addIncomeExpenses"
+    );
 
     } else if (remainingBalance > 0) {
-         overviewDisplay.textContent =
-            "Your income is currently greater than your expenses by " +
+         overviewDisplay.textContent = getTranslation("data.incomeGreater") +
             formatCurrency(
                 remainingBalance
             ) +
@@ -422,8 +424,8 @@ function displayFinancialOverview(
 
 
     } else if (remainingBalance < 0) {
-       overviewDisplay.textContent =
-           "Your expenses currently exceed your income by " +
+       overviewDisplay.textContent = getTranslation(
+           "data.expenseGreater") +
            formatCurrency(
                Math.abs(
                    remainingBalance
@@ -431,8 +433,8 @@ function displayFinancialOverview(
            ) +
            ".";
     } else {
-        overviewDisplay.textContent =
-            "Your income and expenses are currently equal.";
+        overviewDisplay.textContent = getTranslation(
+            "data.balanaceEqual");
     }
 }
 
