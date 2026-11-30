@@ -220,6 +220,13 @@ const translation = {
             "priority.high": "High",
             "priority.medium": "Medium",
             "priority.low": "Low",
+//no  data
+            "data.summaryExpense": "No expense data available.",
+            "data.summaryTotal": "Add income and expenses to see your financial overview.",
+            "data.incomeGreater" : "Your income is currently greater than your expenses by ",
+            "data.expenseGreater" :  "Your expenses currently exceed your income by ",
+            "data.balanceEqual" :  "Your income and expenses are currently equal.",
+     
     },
 //Japanese
 ja: {
