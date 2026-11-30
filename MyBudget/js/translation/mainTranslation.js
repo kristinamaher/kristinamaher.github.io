@@ -464,6 +464,8 @@ ja: {
 "priority.medium": "中",
 "priority.low": "低"
 
+ //data
+ "data.summaryExpense": "支出データがありません。",
 }
 
 };
