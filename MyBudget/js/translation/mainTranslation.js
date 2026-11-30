@@ -226,6 +226,7 @@ const translation = {
             "data.incomeGreater" : "Your income is currently greater than your expenses by ",
             "data.expenseGreater" :  "Your expenses currently exceed your income by ",
             "data.balanceEqual" :  "Your income and expenses are currently equal.",
+            "data." :  "Your income and expenses are currently equal.",
      
     },
 //Japanese
