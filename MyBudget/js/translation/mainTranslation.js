@@ -481,16 +481,6 @@ function getSavedLanguage() {
 }
 
 // ============================================================
-// TRANSLATION KEY
-// ============================================================
-function getTranslation(key) {
-    const language = getSavedLanguage();
-    const selectedTranslations = translation[language] || translation.en;
-
-    return selectedTranslations[key] || key;
-}
-
-// ============================================================
 // APPLY TRANSLATIONS
 // ============================================================
 
