@@ -210,7 +210,6 @@ const translation = {
            "goals.customFrequency": "Custom Frequency Occurrence:",
            "goals.customPlaceholder": "Enter your own frequency",
            "goals.goalAmount": "Goal Amount:",
-           "goals.customPlaceholder": "Enter your own frequency",
            "goals.currentProgress": "Current Progress:",
            "goals.targetDate": "Target Date",
 //Priority
