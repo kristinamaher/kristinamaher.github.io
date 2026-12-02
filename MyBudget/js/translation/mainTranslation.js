@@ -209,7 +209,7 @@ const translation = {
            "goals.select": "Select Frequency",
            "goals.customFrequency": "Custom Frequency Occurrence:",
            "goals.customPlaceholder": "Enter your own frequency",
-           "goals.goalAmountr": "Goal Amount:",
+           "goals.goalAmount": "Goal Amount:",
            "goals.customPlaceholder": "Enter your own frequency",
            "goals.currentProgress": "Current Progress:",
            "goals.targetDate": "Target Date",
@@ -452,7 +452,7 @@ ja: {
 "goals.select": "頻度を選択",
 "goals.customFrequency": "カスタム頻度：",
 "goals.customPlaceholder": "独自の頻度を入力",
-"goals.goalAmountr": "目標金額：",
+"goals.goalAmount": "目標金額：",
 "goals.currentProgress": "現在の進捗：",
 "goals.targetDate": "目標日：",
 
