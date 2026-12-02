@@ -286,19 +286,19 @@ function displayExpenseCategories(
     }
 
     const categoryNames = {
-    housing: getTranslation("category.housing"),
-    food: getTranslation("category.food"),
-    transportation: getTranslation("category.transportation"),
-    utilities: getTranslation("category.utilities"),
-    healthcare: getTranslation("category.healthcare"),
-    entertainment: getTranslation("category.entertainment"),
-    subscription: getTranslation("category.subscription"),
-    education: getTranslation("category.education"),
-    personal: getTranslation("category.personal"),
-    travel: getTranslation("category.travel"),
-    shopping: getTranslation("category.shopping"),
-    insurance: getTranslation("type.insurance"),
-    other: getTranslation("common.other")
+    housing: "category.housing",
+    food: "category.food",
+    transportation: "category.transportation",
+    utilities: "category.utilities",
+    healthcare: "category.healthcare",
+    entertainment: "category.entertainment",
+    subscription: "category.subscription",
+    education: "category.education",
+    personal: "category.personal",
+    travel: "category.travel",
+    shopping: "category.shopping",
+    insurance: "type.insurance",
+    other: "common.other"
 };
 
 
@@ -375,7 +375,7 @@ function displayExpenseCategories(
                 "p"
             );
 
-        emptyMessage.textContent = getTranslation(
+        emptyMessage.textContent = (
         "data.summaryExpense"
     );
 
@@ -416,7 +416,7 @@ function displayFinancialOverview(
     );
 
     } else if (remainingBalance > 0) {
-         overviewDisplay.textContent = getTranslation("data.incomeGreater") +
+         overviewDisplay.textContent = ("data.incomeGreater") +
             formatCurrency(
                 remainingBalance
             ) +
@@ -424,7 +424,7 @@ function displayFinancialOverview(
 
 
     } else if (remainingBalance < 0) {
-       overviewDisplay.textContent = getTranslation(
+       overviewDisplay.textContent = (
            "data.expenseGreater") +
            formatCurrency(
                Math.abs(
@@ -433,7 +433,7 @@ function displayFinancialOverview(
            ) +
            ".";
     } else {
-        overviewDisplay.textContent = getTranslation(
+        overviewDisplay.textContent = (
             "data.balanaceEqual");
     }
 }
