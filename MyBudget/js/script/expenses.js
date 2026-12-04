@@ -48,26 +48,6 @@ function saveCurrentAccount(account) {
 }
 
 // ============================================================
-// CATEGORY INFORMATION
-// ============================================================
-
-const expenseCategoryNames = {
-    housing: "category.housing",
-    food: "category.food",
-    transportation: "category.transportation",
-    utilities: "category.utilities",
-    healthcare: "category.healthcare",
-    entertainment: "category.entertainment",
-    subscription: "category.subscription",
-    education: "category.education",
-    personal: "category.personal",
-    travel: "category.travel",
-    shopping: "category.shopping",
-    insurance: "category.insurance",
-    other: "common.other"
-};
-
-// ============================================================
 // HELPER FUNCTIONS
 // ============================================================
 
